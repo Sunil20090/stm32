@@ -1,0 +1,5 @@
+../Core/Src/runner.c:66:6:execute	16	static
+../Core/Src/runner.c:373:6:check_overflow	4	static
+../Core/Src/runner.c:380:6:systemCall	4	static
+../Core/Src/runner.c:397:6:run	8	static
+../Core/Src/runner.c:405:6:saveProgram	24	static
